@@ -1,5 +1,4 @@
 # ConVeh3D
-# ConVeh3D
 
 <div align="center">
 
