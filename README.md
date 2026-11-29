@@ -1,7 +1,7 @@
 # ConVeh3D
 
 <p align="center">
-  <img src="./overview.png" alt="SIGMAE Overview" width="800"/>
+  <img src="./overview.png" alt="SIGMAE Overview" width="500"/>
 </p>
 
 <div align="center">
