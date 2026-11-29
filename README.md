@@ -30,7 +30,7 @@ The scenes present challenges including occlusion, sparse LiDAR returns, irregul
 
 ## Download
 
-The download link and archive details will be posted here when the dataset is released.
+The dataset can be downloaded through [BaiduNetDisk](https://pan.baidu.com/s/1JhCrduQRdlRJCM8RvRG57A?pwd=g8u9).
 
 <!-- Replace the sentence above with the public download link(s). List the release version, archive size(s), and checksums. Identify any separately distributed point clouds, annotations, or split files. -->
 
