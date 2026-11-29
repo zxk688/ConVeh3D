@@ -1,5 +1,9 @@
 # ConVeh3D
 
+<p align="center">
+  <img src="./overview.png" alt="SIGMAE Overview" width="800"/>
+</p>
+
 <div align="center">
 
 **A LiDAR benchmark for 3D object detection in construction and roadwork scenes**
